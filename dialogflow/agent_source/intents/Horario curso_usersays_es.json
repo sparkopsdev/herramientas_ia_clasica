@@ -1,0 +1,45 @@
+[
+  {
+    "id": "2625c591-f1b7-4dac-8d4c-8200f9690ec8",
+    "data": [
+      {
+        "text": "cuando es la clase de "
+      },
+      {
+        "text": "IA-101",
+        "alias": "codigo_curso",
+        "meta": "@codigo_curso",
+        "userDefined": true
+      },
+      {
+        "text": " el "
+      },
+      {
+        "text": "viernes",
+        "alias": "date",
+        "meta": "@sys.date",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "bf14b6ff-c736-4652-a9a5-919a62dc0cb3",
+    "data": [
+      {
+        "text": "horario de "
+      },
+      {
+        "text": "CLOUD-201",
+        "alias": "codigo_curso",
+        "meta": "@codigo_curso",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

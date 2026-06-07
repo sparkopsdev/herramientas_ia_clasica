@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1afb8605-999a-46f4-8ad9-e614584e43dd",
+    "data": [
+      {
+        "text": "como arreglo el error de docker no encontrado"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "034e810a-0dcf-4a50-8758-8ba0e844769d",
+    "data": [
+      {
+        "text": "consulta en la documentacion como levantar el laboratorio"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "9282f3bf-28be-44ad-8c26-b31936f1a8d9",
+    "data": [
+      {
+        "text": "que dice el manual sobre kubernetes"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "cd2b02c2-2347-4464-bf71-76a635215268",
+    "data": [
+      {
+        "text": "tengo un error tecnico en el laboratorio"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

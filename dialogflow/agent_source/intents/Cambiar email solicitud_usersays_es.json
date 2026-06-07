@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ae210ec5-b6a5-442f-b56a-1c73cf23dcfc",
+    "data": [
+      {
+        "text": "cambia mi correo a "
+      },
+      {
+        "text": "alumno@example.com",
+        "alias": "email",
+        "meta": "@sys.email",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "791709f2-9c66-4c34-9115-e6e84729a405",
+    "data": [
+      {
+        "text": "quiero modificar mi email"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

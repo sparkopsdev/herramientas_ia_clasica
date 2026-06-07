@@ -1,0 +1,38 @@
+[
+  {
+    "value": "acceso",
+    "synonyms": [
+      "acceso"
+    ]
+  },
+  {
+    "value": "laboratorio",
+    "synonyms": [
+      "laboratorio"
+    ]
+  },
+  {
+    "value": "docker",
+    "synonyms": [
+      "docker"
+    ]
+  },
+  {
+    "value": "kubernetes",
+    "synonyms": [
+      "kubernetes"
+    ]
+  },
+  {
+    "value": "evaluacion",
+    "synonyms": [
+      "evaluacion"
+    ]
+  },
+  {
+    "value": "credenciales",
+    "synonyms": [
+      "credenciales"
+    ]
+  }
+]

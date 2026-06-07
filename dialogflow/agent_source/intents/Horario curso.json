@@ -1,0 +1,50 @@
+{
+  "id": "f27d856c-b055-4f6e-9eab-43c076723eb5",
+  "name": "Horario curso",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "course.schedule",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "e2d272cc-1594-4e22-ad54-8e1d4eeb71a9",
+          "required": false,
+          "dataType": "@codigo_curso",
+          "name": "codigo_curso",
+          "value": "$codigo_curso",
+          "isList": false
+        },
+        {
+          "id": "ec2a3fcd-2d36-4135-8153-6f4fd2f2ecec",
+          "required": false,
+          "dataType": "@sys.date",
+          "name": "date",
+          "value": "$date",
+          "isList": false
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": []
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

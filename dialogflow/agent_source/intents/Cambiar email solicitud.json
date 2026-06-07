@@ -1,0 +1,47 @@
+{
+  "id": "4308260e-b94c-4a8e-bbe0-f727faf35f14",
+  "name": "Cambiar email solicitud",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "email.change.request",
+      "affectedContexts": [
+        {
+          "name": "confirm_email_change",
+          "lifespan": 3
+        }
+      ],
+      "parameters": [
+        {
+          "id": "dc76f362-229e-4a42-a674-f948448797d9",
+          "required": false,
+          "dataType": "@sys.email",
+          "name": "email",
+          "value": "$email",
+          "isList": false
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": []
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

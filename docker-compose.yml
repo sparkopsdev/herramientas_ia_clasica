@@ -1,0 +1,40 @@
+services:
+  app:
+    build: .
+    container_name: pontia-voice-agent
+    env_file:
+      - .env
+    environment:
+      WHISPER_DEVICE: ${WHISPER_DEVICE:-cpu}
+      WHISPER_COMPUTE_TYPE: ${WHISPER_COMPUTE_TYPE:-int8}
+    ports:
+      - "57849:8000"
+    volumes:
+      - ./data:/app/data
+      - ./knowledge_base:/app/knowledge_base
+      - ./secrets:/app/secrets:ro
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+#  app-gpu:
+#    profiles: ["gpu"]
+#    build: .
+#    container_name: pontia-voice-agent-gpu
+#    env_file:
+#      - .env
+#    environment:
+#      WHISPER_DEVICE: cuda
+#      WHISPER_COMPUTE_TYPE: float16
+#    ports:
+#      - "8000:8000"
+#    volumes:
+#      - ./data:/app/data
+#      - ./knowledge_base:/app/knowledge_base
+#      - ./secrets:/app/secrets:ro
+#    deploy:
+#      resources:
+#        reservations:
+#          devices:
+#            - driver: nvidia
+#              count: all
+#              capabilities: [gpu]
+#    command: uvicorn app.main:app --host 0.0.0.0 --port 8000

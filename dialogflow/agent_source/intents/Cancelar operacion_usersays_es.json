@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0b8000e9-f59d-4e7d-8234-e5951c617859",
+    "data": [
+      {
+        "text": "cancelar"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "19d4d0fe-9dfb-43ae-af54-f67778cdc608",
+    "data": [
+      {
+        "text": "olvida eso"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "bcc5ab5e-8c11-46df-b74f-42a7b1947aa3",
+    "data": [
+      {
+        "text": "no quiero continuar"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

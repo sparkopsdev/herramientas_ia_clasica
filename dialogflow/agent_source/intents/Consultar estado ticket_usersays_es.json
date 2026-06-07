@@ -1,0 +1,47 @@
+[
+  {
+    "id": "0ee5b499-16e1-4450-94b0-145daf4be134",
+    "data": [
+      {
+        "text": "consulta el ticket "
+      },
+      {
+        "text": "SOP-12345",
+        "alias": "codigo_ticket",
+        "meta": "@codigo_ticket",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "ff0516ad-af5c-42ad-998e-41eeb94e7210",
+    "data": [
+      {
+        "text": "como va mi ticket "
+      },
+      {
+        "text": "ABC-98765",
+        "alias": "codigo_ticket",
+        "meta": "@codigo_ticket",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "2c9222b9-c6fa-46c1-adca-587b3dd6af7a",
+    "data": [
+      {
+        "text": "estado del ticket"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

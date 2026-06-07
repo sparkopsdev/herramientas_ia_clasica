@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PontIA CloudLab Voice Agent</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Asistente de voz PontIA CloudLab</h1>
+      <p>Graba una pregunta o escribe texto. El audio se transcribe con Whisper local, se envia al resolver local de intents y se responde con voz mediante OpenAI TTS.</p>
+
+      <section class="tester-guide" aria-labelledby="testerGuideTitle">
+        <div class="guide-header">
+          <div>
+            <h2 id="testerGuideTitle">Frases para probar</h2>
+            <p>Para la demo de voz, di frases cortas y lo mas parecidas posible a estos ejemplos. Tambien puedes pulsar una frase para copiarla al campo de texto.</p>
+          </div>
+          <button id="toggleExamplesBtn" class="secondary-button" type="button" aria-expanded="true" aria-controls="examplesPanel">Ocultar ejemplos</button>
+        </div>
+
+        <div id="examplesPanel" class="examples-panel">
+          <div class="example-group">
+            <h3>Basicas</h3>
+            <div class="example-list" aria-label="Frases basicas">
+              <button type="button" class="example-chip" data-example="hola">hola</button>
+              <button type="button" class="example-chip" data-example="que puedes hacer">que puedes hacer</button>
+              <button type="button" class="example-chip" data-example="cual es el horario de soporte">cual es el horario de soporte</button>
+              <button type="button" class="example-chip" data-example="que hay que entregar">que hay que entregar</button>
+            </div>
+          </div>
+
+          <div class="example-group">
+            <h3>Tickets y soporte</h3>
+            <div class="example-list" aria-label="Frases de tickets y soporte">
+              <button type="button" class="example-chip" data-example="no puedo entrar a la plataforma">no puedo entrar a la plataforma</button>
+              <button type="button" class="example-chip" data-example="consulta el ticket SOP-12345">consulta el ticket SOP-12345</button>
+              <button type="button" class="example-chip" data-example="abre un ticket de docker para DEVOPS-101">abre un ticket de docker para DEVOPS-101</button>
+              <button type="button" class="example-chip" data-example="cambia mi correo a alumno@example.com">cambia mi correo a alumno@example.com</button>
+              <button type="button" class="example-chip" data-example="confirmar">confirmar</button>
+            </div>
+          </div>
+
+          <div class="example-group">
+            <h3>RAG y laboratorio</h3>
+            <div class="example-list" aria-label="Frases de RAG y laboratorio">
+              <button type="button" class="example-chip" data-example="como arreglo el error de Docker no encontrado">como arreglo el error de Docker no encontrado</button>
+              <button type="button" class="example-chip" data-example="tengo un error tecnico en el laboratorio">tengo un error tecnico en el laboratorio</button>
+              <button type="button" class="example-chip" data-example="que dice el manual sobre kubernetes">que dice el manual sobre kubernetes</button>
+              <button type="button" class="example-chip" data-example="volvamos al tema anterior">volvamos al tema anterior</button>
+              <button type="button" class="example-chip" data-example="cancelar">cancelar</button>
+            </div>
+          </div>
+
+          <div class="voice-tip">
+            <strong>Consejo para voz:</strong> evita frases largas como “hola, esto es una prueba...”. Para probar intents, di una frase concreta, por ejemplo: <span id="recommendedPhrase">como arreglo el error de Docker no encontrado</span>.
+          </div>
+        </div>
+      </section>
+
+      <div class="controls">
+        <button id="recordBtn">Empezar grabacion</button>
+        <button id="stopBtn" disabled>Parar y enviar</button>
+      </div>
+      <form id="textForm">
+        <input id="textInput" type="text" placeholder="Ej: Como arreglo el error Docker no encontrado?" autocomplete="off" />
+        <button type="submit">Enviar texto</button>
+      </form>
+      <div id="status" class="status" aria-live="polite">Listo.</div>
+      <div class="transcript"><strong>Transcripcion:</strong> <span id="transcript">-</span></div>
+      <div class="answer"><strong>Respuesta:</strong> <span id="answer">-</span></div>
+      <audio id="player" controls></audio>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

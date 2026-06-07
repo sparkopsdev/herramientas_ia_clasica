@@ -1,0 +1,56 @@
+[
+  {
+    "id": "d52da2e0-f9e1-4ec3-b6ba-49b09d0c17fa",
+    "data": [
+      {
+        "text": "abre un ticket de "
+      },
+      {
+        "text": "docker",
+        "alias": "tipo_incidencia",
+        "meta": "@tipo_incidencia",
+        "userDefined": true
+      },
+      {
+        "text": " para "
+      },
+      {
+        "text": "DEVOPS-101",
+        "alias": "codigo_curso",
+        "meta": "@codigo_curso",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "63e3f8b9-51f7-4c51-b895-07add477d38d",
+    "data": [
+      {
+        "text": "quiero crear una incidencia de "
+      },
+      {
+        "text": "acceso",
+        "alias": "tipo_incidencia",
+        "meta": "@tipo_incidencia",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "bb606c45-8736-4578-ba7d-0e146afcaa43",
+    "data": [
+      {
+        "text": "abre una incidencia para el laboratorio"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

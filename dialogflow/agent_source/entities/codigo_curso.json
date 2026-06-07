@@ -1,0 +1,10 @@
+{
+  "id": "f8969e6e-49ac-435f-940b-367ad3c1c795",
+  "name": "codigo_curso",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": true,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false,
+  "kind": "KIND_REGEXP"
+}

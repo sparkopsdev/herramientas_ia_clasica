@@ -1,0 +1,14 @@
+[
+  {
+    "value": "(IA|DEVOPS|CLOUD)-\\d{3}",
+    "synonyms": [
+      "(IA|DEVOPS|CLOUD)-\\d{3}"
+    ]
+  },
+  {
+    "value": "(IA|DEVOPS|CLOUD)\\s?\\d{3}",
+    "synonyms": [
+      "(IA|DEVOPS|CLOUD)\\s?\\d{3}"
+    ]
+  }
+]

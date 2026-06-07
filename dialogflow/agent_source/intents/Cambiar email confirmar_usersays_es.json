@@ -1,0 +1,35 @@
+[
+  {
+    "id": "6c9ef839-3a7d-453d-8238-8e8ea728099e",
+    "data": [
+      {
+        "text": "confirmar"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "b49d7b26-24cf-47d1-8160-53dcbcd87a2f",
+    "data": [
+      {
+        "text": "si confirmo"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "1415af25-b4bd-43c0-b811-b035bbf304ae",
+    "data": [
+      {
+        "text": "aplica el cambio"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

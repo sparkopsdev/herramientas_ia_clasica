@@ -1,0 +1,35 @@
+[
+  {
+    "id": "6fb322d8-a084-4385-96c1-7cc9a1cd5b91",
+    "data": [
+      {
+        "text": "que puedes hacer"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "e706ecc3-f764-4bfc-a987-a822eced3dda",
+    "data": [
+      {
+        "text": "en que me ayudas"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "4001bac9-69db-4f46-8225-d7b44956144b",
+    "data": [
+      {
+        "text": "opciones disponibles"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

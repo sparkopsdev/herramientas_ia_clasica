@@ -1,0 +1,35 @@
+[
+  {
+    "id": "d0a14ea7-2eae-4464-b147-b754e4696d3c",
+    "data": [
+      {
+        "text": "cual es el horario de soporte"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "c499508f-d276-4a19-a502-f09791b901da",
+    "data": [
+      {
+        "text": "cuando atiende soporte"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "a0ca5570-2cd1-4697-979a-bc14ff151016",
+    "data": [
+      {
+        "text": "horario de atencion"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

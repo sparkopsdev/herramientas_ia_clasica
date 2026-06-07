@@ -1,0 +1,46 @@
+[
+  {
+    "id": "7664e23f-5829-4352-91ea-bd09b9311949",
+    "data": [
+      {
+        "text": "hola"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "0efe2950-40e4-4d49-a6d7-762aba826aad",
+    "data": [
+      {
+        "text": "buenas"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "e454fc6b-306b-4ca5-b04f-ae6d3cc0921e",
+    "data": [
+      {
+        "text": "buenos dias"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "a703c787-b1e1-451c-8364-3548426bc4d3",
+    "data": [
+      {
+        "text": "necesito ayuda"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

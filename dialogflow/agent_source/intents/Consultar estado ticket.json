@@ -1,0 +1,47 @@
+{
+  "id": "675fa632-6e2c-42c8-8267-e681db9814b5",
+  "name": "Consultar estado ticket",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "ticket.status",
+      "affectedContexts": [
+        {
+          "name": "awaiting_ticket_code",
+          "lifespan": 3
+        }
+      ],
+      "parameters": [
+        {
+          "id": "d92ec79b-2e47-44c6-987e-a506c8e5a27d",
+          "required": false,
+          "dataType": "@codigo_ticket",
+          "name": "codigo_ticket",
+          "value": "$codigo_ticket",
+          "isList": false
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": []
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

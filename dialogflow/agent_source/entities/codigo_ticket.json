@@ -1,0 +1,10 @@
+{
+  "id": "528fa515-b584-44f1-9ed9-e85aebd793b9",
+  "name": "codigo_ticket",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": true,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false,
+  "kind": "KIND_REGEXP"
+}

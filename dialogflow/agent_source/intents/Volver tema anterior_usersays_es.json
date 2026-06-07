@@ -1,0 +1,35 @@
+[
+  {
+    "id": "38b87c98-5f55-43ff-a82d-df97e978bdc6",
+    "data": [
+      {
+        "text": "volvamos al tema anterior"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "946314b6-f128-4dca-8f5a-452eb4e99a9b",
+    "data": [
+      {
+        "text": "retoma la consulta"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  },
+  {
+    "id": "b7eea997-3cfc-4ff1-997d-9ce6660698a5",
+    "data": [
+      {
+        "text": "sigue con lo de antes"
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "updated": 0
+  }
+]

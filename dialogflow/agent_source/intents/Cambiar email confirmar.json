@@ -1,0 +1,35 @@
+{
+  "id": "e551cddc-d767-488b-b5e3-b2a38a61c3ea",
+  "name": "Cambiar email confirmar",
+  "auto": true,
+  "contexts": [
+    "confirm_email_change"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "email.change.confirm",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": []
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

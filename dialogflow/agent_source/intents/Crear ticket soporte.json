@@ -1,0 +1,55 @@
+{
+  "id": "bfb8cff5-274b-4a41-8e42-33ff780ae4d9",
+  "name": "Crear ticket soporte",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "ticket.create",
+      "affectedContexts": [
+        {
+          "name": "last_ticket",
+          "lifespan": 3
+        }
+      ],
+      "parameters": [
+        {
+          "id": "dfa171ae-4c57-4522-a3f9-5634ac428f37",
+          "required": false,
+          "dataType": "@tipo_incidencia",
+          "name": "tipo_incidencia",
+          "value": "$tipo_incidencia",
+          "isList": false
+        },
+        {
+          "id": "501d204a-6f6a-4d39-80cc-73d9dffb9f6d",
+          "required": false,
+          "dataType": "@codigo_curso",
+          "name": "codigo_curso",
+          "value": "$codigo_curso",
+          "isList": false
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "title": "",
+          "textToSpeech": "",
+          "lang": "es",
+          "speech": []
+        }
+      ],
+      "defaultResponsePlatforms": {},
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

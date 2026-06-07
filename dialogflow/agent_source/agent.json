@@ -1,0 +1,21 @@
+{
+  "description": "Asistente de soporte tecnico para PontIA CloudLab con webhook RAG y servicios de voz externos.",
+  "language": "es",
+  "shortDescription": "Soporte tecnico CloudLab",
+  "examples": "",
+  "linkToDocs": "",
+  "displayName": "PontIA CloudLab Voice Agent",
+  "disableInteractionLogs": false,
+  "disableStackdriverLogs": true,
+  "defaultTimezone": "Europe/Madrid",
+  "webhook": {
+    "url": "https://REEMPLAZAR-POR-TU-DOMINIO/dialogflow/webhook",
+    "headers": {},
+    "available": true,
+    "useForDomains": false,
+    "cloudFunctionsEnabled": false,
+    "cloudFunctionsInitialized": false
+  },
+  "isPrivate": true,
+  "customClassifierMode": "use.after"
+}
